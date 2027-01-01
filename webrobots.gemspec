@@ -14,8 +14,7 @@ Gem::Specification.new do |s|
 This library helps write robots.txt compliant web robots in Ruby.
   EOS
 
-  s.files         = `git ls-files`.split("\n")
-  s.test_files    = s.files.grep(%r{/test_[^/]+\.rb$})
+  s.files         = `git ls-files -- lib LICENSE.txt README.rdoc`.split("\n")
   s.executables   = s.files.grep(%r{^bin/[^.]}).map{ |f| File.basename(f) }
   s.require_paths = ["lib"]
 
